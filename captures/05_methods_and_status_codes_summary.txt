@@ -1,0 +1,41 @@
+﻿# 05_methods_and_status_codes
+
+WHAT TO SCREENSHOT:
+Filter 'http' -> mark: 200 OK with Content-Length; HEAD response (headers only, no body); 301 with 'Location: /index.html'; 301 /about -> /about/; 404 Not Found; POST /submit with Content-Type application/x-www-form-urlencoded and its request body (Expand 'HTML Form URL Encoded').
+
+---- TCP connections (SYN without ACK) ----
+1	192.168.10.10	56994	192.168.30.10	8080
+13	192.168.10.10	56995	192.168.30.10	8080
+22	192.168.10.10	56996	192.168.30.10	8080
+31	192.168.10.10	56997	192.168.30.10	8080
+40	192.168.10.10	56998	192.168.30.10	8080
+49	192.168.10.10	56999	192.168.30.10	8080
+
+---- HTTP messages ----
+frame	src	sport	dst	dport	stream	method	uri	version	status
+4	192.168.10.10	56994	192.168.30.10	8080	0	GET	/index.html	HTTP/1.1	
+7	192.168.30.10	8080	192.168.10.10	56994	0		/index.html		200
+16	192.168.10.10	56995	192.168.30.10	8080	1	HEAD	/index.html	HTTP/1.1	
+17	192.168.30.10	8080	192.168.10.10	56995	1		/index.html		200
+25	192.168.10.10	56996	192.168.30.10	8080	2	GET	/old	HTTP/1.1	
+26	192.168.30.10	8080	192.168.10.10	56996	2		/old		301
+34	192.168.10.10	56997	192.168.30.10	8080	3	GET	/about	HTTP/1.1	
+35	192.168.30.10	8080	192.168.10.10	56997	3		/about		301
+43	192.168.10.10	56998	192.168.30.10	8080	4	GET	/does-not-exist.html	HTTP/1.1	
+44	192.168.30.10	8080	192.168.10.10	56998	4		/does-not-exist.html		404
+52	192.168.10.10	56999	192.168.30.10	8080	5	POST	/submit	HTTP/1.1	
+53	192.168.30.10	8080	192.168.10.10	56999	5		/submit		200
+
+---- TCP conversations ----
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.10.10:56994        <-> 192.168.30.10:8080               6 4170 bytes       6 428 bytes      12 4598 bytes     0.000000000         0.0565
+192.168.10.10:56995        <-> 192.168.30.10:8080               4 533 bytes       5 375 bytes       9 908 bytes     0.080225300         0.0240
+192.168.10.10:56996        <-> 192.168.30.10:8080               4 705 bytes       5 367 bytes       9 1072 bytes     0.127929200         0.0728
+192.168.10.10:56997        <-> 192.168.30.10:8080               4 670 bytes       5 369 bytes       9 1039 bytes     0.218220700         0.0586
+192.168.10.10:56998        <-> 192.168.30.10:8080               4 661 bytes       5 383 bytes       9 1044 bytes     0.311763800         0.0525
+192.168.10.10:56999        <-> 192.168.30.10:8080               4 771 bytes       5 465 bytes       9 1236 bytes     0.388458800         0.0613
+================================================================================

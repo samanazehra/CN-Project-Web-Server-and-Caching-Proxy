@@ -1,0 +1,126 @@
+===== Laptop B (R2: origin server) - 2026-12-01 13:59:45 =====
+
+----- ipconfig (project interfaces) -----
+
+InterfaceAlias IPAddress      PrefixLength
+-------------- ---------      ------------
+LAN-SERVER     192.168.30.10            24
+LAN-SERVER     192.168.30.1             24
+LAN-PROXY      169.254.89.254           16
+LAN-CLIENT     169.254.95.6             16
+Wi-Fi          10.212.250.8             24
+
+
+
+----- forwarding (router mode) -----
+
+InterfaceAlias Forwarding WeakHostSend WeakHostReceive
+-------------- ---------- ------------ ---------------
+LAN-SERVER        Enabled      Enabled         Enabled
+LAN-PROXY        Disabled     Disabled        Disabled
+LAN-CLIENT       Disabled     Disabled        Disabled
+Wi-Fi             Enabled      Enabled         Enabled
+
+
+
+----- route print -4 -----
+===========================================================================
+Interface List
+ 14...10 62 e5 eb ec 16 ......Intel(R) Ethernet Connection (4) I219-LM
+  8...0a 00 27 00 00 08 ......VirtualBox Host-Only Ethernet Adapter
+ 49...02 00 4c 4f 4f 50 ......Microsoft KM-TEST Loopback Adapter
+ 54...02 00 4c 4f 4f 50 ......Microsoft KM-TEST Loopback Adapter #2
+ 59...02 00 4c 4f 4f 50 ......Microsoft KM-TEST Loopback Adapter #3
+  6...7c 2a 31 0d f2 33 ......Microsoft Wi-Fi Direct Virtual Adapter
+ 13...7e 2a 31 0d f2 32 ......Microsoft Wi-Fi Direct Virtual Adapter #2
+  4...7c 2a 31 0d f2 32 ......Intel(R) Dual Band Wireless-AC 8265
+ 19...7c 2a 31 0d f2 36 ......Bluetooth Device (Personal Area Network)
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0   10.212.250.137     10.212.250.8     55
+     10.212.250.0    255.255.255.0         On-link      10.212.250.8    311
+     10.212.250.8  255.255.255.255         On-link      10.212.250.8    311
+   10.212.250.255  255.255.255.255         On-link      10.212.250.8    311
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+      169.254.0.0      255.255.0.0         On-link      169.254.95.6    756
+      169.254.0.0      255.255.0.0         On-link    169.254.89.254    756
+   169.254.89.254  255.255.255.255         On-link    169.254.89.254    756
+     169.254.95.6  255.255.255.255         On-link      169.254.95.6    756
+  169.254.255.255  255.255.255.255         On-link      169.254.95.6    756
+  169.254.255.255  255.255.255.255         On-link    169.254.89.254    756
+     192.168.10.0    255.255.255.0   10.212.250.194     10.212.250.8     56
+     192.168.20.0    255.255.255.0   10.212.250.194     10.212.250.8     56
+     192.168.30.0    255.255.255.0         On-link     192.168.30.10    756
+     192.168.30.1  255.255.255.255         On-link     192.168.30.10    756
+    192.168.30.10  255.255.255.255         On-link     192.168.30.10    756
+   192.168.30.255  255.255.255.255         On-link     192.168.30.10    756
+     192.168.56.0    255.255.255.0         On-link      192.168.56.1    281
+     192.168.56.1  255.255.255.255         On-link      192.168.56.1    281
+   192.168.56.255  255.255.255.255         On-link      192.168.56.1    281
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link      192.168.56.1    281
+        224.0.0.0        240.0.0.0         On-link      10.212.250.8    311
+        224.0.0.0        240.0.0.0         On-link      169.254.95.6    756
+        224.0.0.0        240.0.0.0         On-link    169.254.89.254    756
+        224.0.0.0        240.0.0.0         On-link     192.168.30.10    756
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link      192.168.56.1    281
+  255.255.255.255  255.255.255.255         On-link      10.212.250.8    311
+  255.255.255.255  255.255.255.255         On-link      169.254.95.6    756
+  255.255.255.255  255.255.255.255         On-link    169.254.89.254    756
+  255.255.255.255  255.255.255.255         On-link     192.168.30.10    756
+===========================================================================
+Persistent Routes:
+  None
+
+----- ping -n 4 -S 192.168.30.10 192.168.10.10 -----
+
+Pinging 192.168.10.10 from 192.168.30.10 with 32 bytes of data:
+Reply from 192.168.10.10: bytes=32 time=4ms TTL=126
+Reply from 192.168.10.10: bytes=32 time=16ms TTL=126
+Reply from 192.168.10.10: bytes=32 time=11ms TTL=126
+Reply from 192.168.10.10: bytes=32 time=10ms TTL=126
+
+Ping statistics for 192.168.10.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 16ms, Average = 10ms
+
+----- tracert -d -w 1000 192.168.10.10 -----
+
+Tracing route to 192.168.10.10 over a maximum of 8 hops
+
+  1    26 ms     *        *     10.212.250.194
+  2     9 ms    29 ms     9 ms  192.168.10.10
+
+Trace complete.
+
+----- ping -n 4 -S 192.168.30.10 192.168.20.10 -----
+
+Pinging 192.168.20.10 from 192.168.30.10 with 32 bytes of data:
+Reply from 192.168.20.10: bytes=32 time=9ms TTL=126
+Reply from 192.168.20.10: bytes=32 time=5ms TTL=126
+Reply from 192.168.20.10: bytes=32 time=20ms TTL=126
+Reply from 192.168.20.10: bytes=32 time=35ms TTL=126
+
+Ping statistics for 192.168.20.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 35ms, Average = 17ms
+
+----- tracert -d -w 1000 192.168.20.10 -----
+
+Tracing route to 192.168.20.10 over a maximum of 8 hops
+
+  1    29 ms     *        9 ms  10.212.250.194
+  2    14 ms    36 ms    19 ms  192.168.20.10
+
+Trace complete.
+

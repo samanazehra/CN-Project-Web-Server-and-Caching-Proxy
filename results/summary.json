@@ -1,0 +1,1215 @@
+{
+ "conditions": [
+  20,
+  100,
+  200
+ ],
+ "summary": {
+  "20|nonpersistent": {
+   "plt_ms": {
+    "mean": 4232.933333333333,
+    "std": 115.11834316621052,
+    "min": 4102.9,
+    "max": 4321.84,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 3762.5
+  },
+  "20|parallel": {
+   "plt_ms": {
+    "mean": 960.39,
+    "std": 67.15450468881444,
+    "min": 889.09,
+    "max": 1022.44,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 895.8333333333333
+  },
+  "20|persistent": {
+   "plt_ms": {
+    "mean": 2261.7433333333333,
+    "std": 203.389245618674,
+    "min": 2105.78,
+    "max": 2491.79,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 1970.8333333333333
+  },
+  "20|proxy_cold": {
+   "plt_ms": {
+    "mean": 2411.8966666666665,
+    "std": 428.600469124024,
+    "min": 2124.39,
+    "max": 2904.51,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 1970.8333333333333
+  },
+  "20|proxy_warm": {
+   "plt_ms": {
+    "mean": 26.303333333333335,
+    "std": 6.287704933704615,
+    "min": 21.5,
+    "max": 33.42,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 0.0
+  },
+  "20|proxy_revalidate": {
+   "plt_ms": {
+    "mean": 2333.96,
+    "std": 473.8285868328334,
+    "min": 1982.59,
+    "max": 2872.85,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   },
+   "theory_plt_ms": 1881.25
+  },
+  "20|lg_direct_close": {
+   "tcp_connections": {
+    "mean": 262.0,
+    "std": 13.74772708486752,
+    "min": 250.0,
+    "max": 277.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 51.416666666666664,
+    "std": 2.7639163036049674,
+    "min": 48.98,
+    "max": 54.42,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 154.63666666666668,
+    "std": 8.198245747312853,
+    "min": 146.02,
+    "max": 162.34,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   }
+  },
+  "20|lg_direct_keepalive": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 78.88666666666667,
+    "std": 6.140035287629321,
+    "min": 74.25,
+    "max": 85.85,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 101.20333333333333,
+    "std": 7.885209783723788,
+    "min": 92.39,
+    "max": 107.59,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   }
+  },
+  "20|lg_proxy_hit": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 2753.3500000000004,
+    "std": 627.4824772852227,
+    "min": 2379.51,
+    "max": 3477.78,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 2.986666666666667,
+    "std": 0.6035174672976196,
+    "min": 2.29,
+    "max": 3.35,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 89.58333333333333,
+    "std": 3.5421085998785116,
+    "min": 85.67,
+    "max": 92.57,
+    "n": 3
+   }
+  },
+  "100|nonpersistent": {
+   "plt_ms": {
+    "mean": 8479.296666666667,
+    "std": 302.8858703098139,
+    "min": 8289.14,
+    "max": 8828.58,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 7238.839999999999
+  },
+  "100|parallel": {
+   "plt_ms": {
+    "mean": 2001.5033333333333,
+    "std": 242.28394836087128,
+    "min": 1791.76,
+    "max": 2266.71,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 1723.5333333333333
+  },
+  "100|persistent": {
+   "plt_ms": {
+    "mean": 4580.626666666667,
+    "std": 182.51007652547125,
+    "min": 4458.07,
+    "max": 4790.38,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 3791.773333333333
+  },
+  "100|proxy_cold": {
+   "plt_ms": {
+    "mean": 4878.2733333333335,
+    "std": 520.8003516063837,
+    "min": 4520.31,
+    "max": 5475.74,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 3791.773333333333
+  },
+  "100|proxy_warm": {
+   "plt_ms": {
+    "mean": 17.803333333333335,
+    "std": 3.112576638949366,
+    "min": 15.81,
+    "max": 21.39,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 0.0
+  },
+  "100|proxy_revalidate": {
+   "plt_ms": {
+    "mean": 4064.423333333333,
+    "std": 217.13853051297298,
+    "min": 3829.4,
+    "max": 4257.58,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   },
+   "theory_plt_ms": 3619.4199999999996
+  },
+  "100|lg_direct_close": {
+   "tcp_connections": {
+    "mean": 116.33333333333333,
+    "std": 5.686240703077327,
+    "min": 110.0,
+    "max": 121.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 21.843333333333334,
+    "std": 1.316067374161875,
+    "min": 20.44,
+    "max": 23.05,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 363.11,
+    "std": 21.057153178908102,
+    "min": 345.23,
+    "max": 386.32,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   }
+  },
+  "100|lg_direct_keepalive": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 34.14333333333333,
+    "std": 3.860988647138622,
+    "min": 29.76,
+    "max": 37.04,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 235.27666666666667,
+    "std": 27.768814042615006,
+    "min": 215.9,
+    "max": 267.09,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   }
+  },
+  "100|lg_proxy_hit": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 2739.49,
+    "std": 416.3491886625935,
+    "min": 2496.62,
+    "max": 3220.24,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 2.953333333333333,
+    "std": 0.40991869112463425,
+    "min": 2.48,
+    "max": 3.19,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 172.35333333333332,
+    "std": 16.979356093012864,
+    "min": 156.4,
+    "max": 190.2,
+    "n": 3
+   }
+  },
+  "200|nonpersistent": {
+   "plt_ms": {
+    "mean": 13363.9,
+    "std": 959.6392573774791,
+    "min": 12265.16,
+    "max": 14037.71,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 11814.18
+  },
+  "200|parallel": {
+   "plt_ms": {
+    "mean": 2853.076666666667,
+    "std": 166.2580717839989,
+    "min": 2708.42,
+    "max": 3034.71,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 2812.9
+  },
+  "200|persistent": {
+   "plt_ms": {
+    "mean": 7171.58,
+    "std": 651.1277327068783,
+    "min": 6430.29,
+    "max": 7651.01,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 6188.38
+  },
+  "200|proxy_cold": {
+   "plt_ms": {
+    "mean": 7093.0233333333335,
+    "std": 385.6121182397322,
+    "min": 6825.71,
+    "max": 7535.07,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 6188.38
+  },
+  "200|proxy_warm": {
+   "plt_ms": {
+    "mean": 17.293333333333333,
+    "std": 0.4154916766113764,
+    "min": 16.89,
+    "max": 17.72,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 0.0
+  },
+  "200|proxy_revalidate": {
+   "plt_ms": {
+    "mean": 6271.446666666667,
+    "std": 179.04340181456922,
+    "min": 6079.1,
+    "max": 6433.26,
+    "n": 3
+   },
+   "tcp_connections": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 3
+   },
+   "origin_requests": {
+    "mean": 21.0,
+    "std": 0.0,
+    "min": 21.0,
+    "max": 21.0,
+    "n": 3
+   },
+   "origin_bytes": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "origin_tcp_connections": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "hit_ratio": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 3
+   },
+   "bytes_saved": {
+    "mean": 186930.0,
+    "std": 0.0,
+    "min": 186930.0,
+    "max": 186930.0,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   },
+   "theory_plt_ms": 5907.09
+  },
+  "200|lg_direct_close": {
+   "tcp_connections": {
+    "mean": 70.66666666666667,
+    "std": 6.110100926607787,
+    "min": 64.0,
+    "max": 76.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 12.93,
+    "std": 1.0633437826027852,
+    "min": 11.71,
+    "max": 13.66,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 610.8066666666666,
+    "std": 63.37633732974264,
+    "min": 561.46,
+    "max": 682.28,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   }
+  },
+  "200|lg_direct_keepalive": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 22.796666666666667,
+    "std": 1.1707405064032483,
+    "min": 21.52,
+    "max": 23.82,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 343.31666666666666,
+    "std": 14.681043332588226,
+    "min": 327.22,
+    "max": 355.97,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   }
+  },
+  "200|lg_proxy_hit": {
+   "tcp_connections": {
+    "mean": 8.0,
+    "std": 0.0,
+    "min": 8.0,
+    "max": 8.0,
+    "n": 3
+   },
+   "req_per_s": {
+    "mean": 3398.14,
+    "std": 21.45537694844823,
+    "min": 3381.66,
+    "max": 3422.4,
+    "n": 3
+   },
+   "latency_mean_ms": {
+    "mean": 2.3466666666666667,
+    "std": 0.015275252316519383,
+    "min": 2.33,
+    "max": 2.36,
+    "n": 3
+   },
+   "measured_rtt_ms": {
+    "mean": 281.29,
+    "std": 9.928368446023743,
+    "min": 274.54,
+    "max": 292.69,
+    "n": 3
+   }
+  }
+ }
+}

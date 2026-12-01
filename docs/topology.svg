@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="470" fill="#ffffff"/>
+  <text x="500" y="24" text-anchor="middle" font-size="16" font-weight="bold">P20 routed topology: 2 routers, 4 subnets (2 Windows laptops, no VMs)</text>
+
+  <!-- Laptop A -->
+  <rect x="15" y="40" width="440" height="360" rx="12" fill="#f4f8ff" stroke="#6b8fc7" stroke-dasharray="6 4"/>
+  <text x="30" y="62" font-weight="bold" fill="#2a4d8f">Laptop A  =  Router R1  (IPv4 forwarding enabled)</text>
+
+  <!-- client host -->
+  <rect x="35" y="85" width="170" height="70" rx="8" fill="#fff" stroke="#333"/>
+  <text x="120" y="107" text-anchor="middle" font-weight="bold">Client host</text>
+  <text x="120" y="125" text-anchor="middle">192.168.10.10</text>
+  <text x="120" y="143" text-anchor="middle" font-size="11" fill="#555">client.py / loadgen.py / curl</text>
+
+  <!-- proxy host -->
+  <rect x="35" y="285" width="170" height="70" rx="8" fill="#fff" stroke="#333"/>
+  <text x="120" y="307" text-anchor="middle" font-weight="bold">Caching proxy</text>
+  <text x="120" y="325" text-anchor="middle">192.168.20.10 : 3128</text>
+  <text x="120" y="343" text-anchor="middle" font-size="11" fill="#555">proxy.py (thread pool, LRU)</text>
+
+  <!-- R1 -->
+  <circle cx="345" cy="220" r="42" fill="#e8f0fe" stroke="#2a4d8f" stroke-width="2"/>
+  <text x="345" y="216" text-anchor="middle" font-weight="bold" font-size="16">R1</text>
+  <text x="345" y="234" text-anchor="middle" font-size="11">Windows router</text>
+
+  <!-- LAN-CLIENT link -->
+  <line x1="205" y1="120" x2="315" y2="190" stroke="#333" stroke-width="2"/>
+  <rect x="212" y="138" width="96" height="32" fill="#f4f8ff"/>
+  <text x="260" y="151" text-anchor="middle" font-size="11" fill="#2a4d8f" font-weight="bold">LAN-CLIENT</text>
+  <text x="260" y="165" text-anchor="middle" font-size="11" fill="#2a4d8f">192.168.10.0/24</text>
+  <text x="312" y="180" font-size="11" text-anchor="end">.1</text>
+  <!-- LAN-PROXY link -->
+  <line x1="205" y1="320" x2="315" y2="250" stroke="#333" stroke-width="2"/>
+  <rect x="212" y="270" width="96" height="32" fill="#f4f8ff"/>
+  <text x="260" y="283" text-anchor="middle" font-size="11" fill="#2a4d8f" font-weight="bold">LAN-PROXY</text>
+  <text x="260" y="297" text-anchor="middle" font-size="11" fill="#2a4d8f">192.168.20.0/24</text>
+  <text x="312" y="270" font-size="11" text-anchor="end">.1</text>
+
+  <!-- Laptop B -->
+  <rect x="610" y="40" width="375" height="360" rx="12" fill="#f3fbf5" stroke="#5a9a6e" stroke-dasharray="6 4"/>
+  <text x="625" y="62" font-weight="bold" fill="#1a6b35">Laptop B  =  Router R2  (IPv4 forwarding enabled)</text>
+
+  <circle cx="680" cy="220" r="42" fill="#e6f4ea" stroke="#1a6b35" stroke-width="2"/>
+  <text x="680" y="216" text-anchor="middle" font-weight="bold" font-size="16">R2</text>
+  <text x="680" y="234" text-anchor="middle" font-size="11">Windows router</text>
+
+  <rect x="815" y="185" width="170" height="70" rx="8" fill="#fff" stroke="#333"/>
+  <text x="897" y="207" text-anchor="middle" font-weight="bold">Origin web server</text>
+  <text x="897" y="225" text-anchor="middle">192.168.30.10 : 8080</text>
+  <text x="897" y="243" text-anchor="middle" font-size="11" fill="#555">server.py (HTTP/1.1, 20 objects)</text>
+
+  <line x1="722" y1="220" x2="815" y2="220" stroke="#333" stroke-width="2"/>
+  <text x="772" y="210" text-anchor="middle" font-size="10" fill="#1a6b35">LAN-SERVER</text>
+  <text x="772" y="238" text-anchor="middle" font-size="10" fill="#1a6b35">192.168.30.0/24</text>
+  <text x="724" y="212" font-size="11">.1</text>
+
+  <!-- Transit Wi-Fi -->
+  <line x1="387" y1="220" x2="638" y2="220" stroke="#b26b00" stroke-width="3"/>
+  <rect x="455" y="196" width="115" height="48" rx="8" fill="#fff7e6" stroke="#b26b00"/>
+  <text x="512" y="216" text-anchor="middle" font-weight="bold" font-size="12">Wi-Fi AP</text>
+  <text x="512" y="233" text-anchor="middle" font-size="11">(layer-2 switch)</text>
+  <text x="512" y="270" text-anchor="middle" font-size="12" fill="#b26b00" font-weight="bold">TRANSIT subnet = Wi-Fi LAN</text>
+  <text x="512" y="287" text-anchor="middle" font-size="11" fill="#b26b00">10.212.250.0/24 (DHCP)</text>
+  <text x="390" y="244" font-size="11">.194 (R1)</text>
+  <text x="575" y="244" font-size="11">.8 (R2)</text>
+
+  <!-- Clumsy -->
+  <rect x="385" y="140" width="125" height="40" rx="6" fill="#ffeef0" stroke="#cf222e"/>
+  <text x="447" y="157" text-anchor="middle" font-size="11" fill="#cf222e" font-weight="bold">Clumsy (WinDivert)</text>
+  <text x="447" y="172" text-anchor="middle" font-size="11" fill="#cf222e">+20 / +100 / +200 ms RTT</text>
+  <line x1="447" y1="180" x2="447" y2="214" stroke="#cf222e" stroke-dasharray="3 3"/>
+
+  <!-- Flows -->
+  <path d="M 205 100 C 420 60, 700 60, 875 182" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="470" y="104" text-anchor="middle" fill="#1f6feb" font-size="12">(1) direct HTTP/1.0 &amp; HTTP/1.1</text>
+  <text x="470" y="119" text-anchor="middle" fill="#1f6feb" font-size="11">192.168.10.10 -&gt; 192.168.30.10:8080</text>
+  <path d="M 120 155 L 120 283" fill="none" stroke="#8250df" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="128" y="225" fill="#8250df" font-size="12">(2) client -&gt; proxy</text>
+  <text x="128" y="240" fill="#8250df" font-size="11">GET http://... (absolute-form)</text>
+  <path d="M 205 345 C 420 380, 720 380, 885 257" fill="none" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="540" y="393" text-anchor="middle" fill="#1a7f37" font-size="12">(3) proxy -&gt; origin (MISS / conditional GET -&gt; 304)  src 192.168.20.10</text>
+
+  <text x="500" y="428" text-anchor="middle" font-size="12" fill="#333">Static routes: R1: 192.168.30.0/24 via 10.212.250.8    |    R2: 192.168.10.0/24 and 192.168.20.0/24 via 10.212.250.194</text>
+  <text x="500" y="450" text-anchor="middle" font-size="12" fill="#333">Subnets: LAN-CLIENT, LAN-PROXY, TRANSIT (Wi-Fi), LAN-SERVER  -  Ports: HTTP 8080 (origin), 3128 (proxy), ICMP for ping/tracert</text>
+</svg>

@@ -1,0 +1,110 @@
+﻿===== Laptop A (R1: client + proxy) - 2026-12-01 13:59:35 =====
+
+----- ipconfig (project interfaces) -----
+
+InterfaceAlias IPAddress      PrefixLength
+-------------- ---------      ------------
+LAN-PROXY      192.168.20.10            24
+LAN-PROXY      192.168.20.1             24
+LAN-CLIENT     192.168.10.10            24
+LAN-CLIENT     192.168.10.1             24
+Wi-Fi          10.212.250.194           24
+
+
+
+----- forwarding (router mode) -----
+
+InterfaceAlias Forwarding WeakHostSend WeakHostReceive
+-------------- ---------- ------------ ---------------
+LAN-PROXY         Enabled      Enabled         Enabled
+LAN-CLIENT        Enabled      Enabled         Enabled
+Wi-Fi             Enabled      Enabled         Enabled
+
+
+
+----- route print -4 -----
+===========================================================================
+Interface List
+ 20...02 00 4c 4f 4f 50 ......Microsoft KM-TEST Loopback Adapter
+ 45...02 00 4c 4f 4f 50 ......Microsoft KM-TEST Loopback Adapter #2
+ 18...b4 0e de ca 25 34 ......Microsoft Wi-Fi Direct Virtual Adapter
+ 10...b4 0e de ca 25 33 ......Intel(R) Wi-Fi 6 AX201 160MHz
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0   10.212.250.137   10.212.250.194     55
+     10.212.250.0    255.255.255.0         On-link    10.212.250.194    311
+   10.212.250.194  255.255.255.255         On-link    10.212.250.194    311
+   10.212.250.255  255.255.255.255         On-link    10.212.250.194    311
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+     192.168.10.0    255.255.255.0         On-link     192.168.10.10    756
+     192.168.10.1  255.255.255.255         On-link     192.168.10.10    756
+    192.168.10.10  255.255.255.255         On-link     192.168.10.10    756
+   192.168.10.255  255.255.255.255         On-link     192.168.10.10    756
+     192.168.20.0    255.255.255.0         On-link     192.168.20.10    756
+     192.168.20.1  255.255.255.255         On-link     192.168.20.10    756
+    192.168.20.10  255.255.255.255         On-link     192.168.20.10    756
+   192.168.20.255  255.255.255.255         On-link     192.168.20.10    756
+     192.168.30.0    255.255.255.0     10.212.250.8   10.212.250.194     56
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link    10.212.250.194    311
+        224.0.0.0        240.0.0.0         On-link     192.168.10.10    756
+        224.0.0.0        240.0.0.0         On-link     192.168.20.10    756
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link    10.212.250.194    311
+  255.255.255.255  255.255.255.255         On-link     192.168.10.10    756
+  255.255.255.255  255.255.255.255         On-link     192.168.20.10    756
+===========================================================================
+Persistent Routes:
+  None
+
+----- ping -n 4 -S 192.168.10.10 192.168.30.1 -----
+
+Pinging 192.168.30.1 from 192.168.10.10 with 32 bytes of data:
+Reply from 192.168.30.1: bytes=32 time=15ms TTL=126
+Reply from 192.168.30.1: bytes=32 time=14ms TTL=126
+Reply from 192.168.30.1: bytes=32 time=5ms TTL=126
+Reply from 192.168.30.1: bytes=32 time=33ms TTL=126
+
+Ping statistics for 192.168.30.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 33ms, Average = 16ms
+
+----- tracert -d -w 1000 192.168.30.1 -----
+
+Tracing route to 192.168.30.1 over a maximum of 8 hops
+
+  1    20 ms     *        *     10.212.250.8 
+  2    29 ms     5 ms     4 ms  192.168.30.1 
+
+Trace complete.
+
+----- ping -n 4 -S 192.168.10.10 192.168.30.10 -----
+
+Pinging 192.168.30.10 from 192.168.10.10 with 32 bytes of data:
+Reply from 192.168.30.10: bytes=32 time=17ms TTL=126
+Reply from 192.168.30.10: bytes=32 time=11ms TTL=126
+Reply from 192.168.30.10: bytes=32 time=14ms TTL=126
+Reply from 192.168.30.10: bytes=32 time=55ms TTL=126
+
+Ping statistics for 192.168.30.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 11ms, Maximum = 55ms, Average = 24ms
+
+----- tracert -d -w 1000 192.168.30.10 -----
+
+Tracing route to 192.168.30.10 over a maximum of 8 hops
+
+  1     9 ms     *       12 ms  10.212.250.8 
+  2     9 ms    13 ms    21 ms  192.168.30.10 
+
+Trace complete.
+

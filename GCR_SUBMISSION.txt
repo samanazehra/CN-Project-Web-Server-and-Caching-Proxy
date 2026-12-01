@@ -1,0 +1,7 @@
+CS3001 Computer Networks - Fall 2026 - Project 20
+HTTP/1.1 Web Server and Caching Proxy from Sockets
+Syeda Samana Zehra Rizvi (24K-0710), Fizza Batool (24K-0587) - Section BCS-5D
+
+GitHub repository: https://github.com/samanazehra/CN-Project-Web-Server-and-Caching-Proxy
+Demo video (Google Drive): <PASTE GOOGLE DRIVE LINK HERE>
+Technical report: Technical_Report.pdf (attached, also in the repository root)

@@ -1,0 +1,17 @@
+﻿# 06_icmp_ping_traceroute
+
+WHAT TO SCREENSHOT:
+Filter 'icmp' -> Echo request/reply between 192.168.10.10 and 192.168.30.10 (routed between subnets via R1/R2), and the traceroute probes with increasing TTL (expand IPv4 header -> Time to Live).
+
+---- TCP connections (SYN without ACK) ----
+
+---- HTTP messages ----
+frame	src	sport	dst	dport	stream	method	uri	version	status
+
+---- TCP conversations ----
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+================================================================================

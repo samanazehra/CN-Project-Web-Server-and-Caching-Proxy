@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+report/Technical_Report.html
+project requirements doc.docx
+~$*
+video_build/
